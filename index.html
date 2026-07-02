@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Família Presente, Futuro Diferente</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header class="hero">
+<h1>Família Presente, Futuro Diferente</h1>
+<p>Conectando família, escola e comunidade para uma educação de qualidade.</p>
+<input id="escola" placeholder="Digite o nome da escola">
+<button onclick="buscarEscola()">Pesquisar Escola</button>
+</header>
+
+<section class="stats">
+<div class="card"><span class="counter" data-target="325">0</span><p>Pais Participantes</p></div>
+<div class="card"><span class="counter" data-target="18">0</span><p>Palestras</p></div>
+<div class="card"><span class="counter" data-target="12">0</span><p>Escolas</p></div>
+</section>
+
+<section class="container">
+<h2>ODS 4 - Educação de Qualidade</h2>
+<div class="placeholder">Imagem Principal do Projeto</div>
+<p>Quando a família participa da vida escolar, os estudantes apresentam melhores resultados e maior motivação.</p>
+</section>
+
+<nav>
+<a href="escola.html">Ver Escola Exemplo</a>
+<a href="sugestoes.html">Enviar Sugestões</a>
+</nav>
+
+<section class="container">
+<h2>Mural da Família</h2>
+<p>Espaço de demonstração para publicar avisos e fotos para as famílias.</p>
+<input type="text" id="tituloPost" placeholder="Título do aviso">
+<textarea id="textoPost" placeholder="Digite a informação para as famílias"></textarea>
+<input type="file" id="imagemPost" accept="image/*">
+<button onclick="publicarPost()">Publicar</button>
+<div id="muralFamilia"></div>
+</section>
+
+</body>
+</html>
